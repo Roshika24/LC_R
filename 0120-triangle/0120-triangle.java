@@ -3,7 +3,7 @@ class Solution {
         int n=triangle.size();
        
         int [] prev=new int[n];
-        Arrays.fill(prev,Integer.MAX_VALUE);
+       // Arrays.fill(prev,Integer.MAX_VALUE);
         prev[0]=triangle.get(0).get(0);
         for(int i=1;i<n;i++){
              int [] curr=new int[n];
@@ -18,7 +18,8 @@ class Solution {
         }
         int ans=Integer.MAX_VALUE;
         for(int i=0;i<n;i++){
-          if(prev[i]!=Integer.MAX_VALUE)ans=Math.min(ans, prev[i]);
+          //if(prev[i]!=Integer.MAX_VALUE)
+          ans=Math.min(ans, prev[i]);
         }
         return ans;
     }

@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/Roshika24/LC_R/tree/master/0064-minimum-path-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Roshika24/LC_R/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0169-majority-element](https://github.com/Roshika24/LC_R/tree/master/0169-majority-element) |
 | [0542-01-matrix](https://github.com/Roshika24/LC_R/tree/master/0542-01-matrix) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/Roshika24/LC_R/tree/master/0064-minimum-path-sum) |
 | [0542-01-matrix](https://github.com/Roshika24/LC_R/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Roshika24/LC_R/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Roshika24/LC_R/tree/master/0994-rotting-oranges) |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/Roshika24/LC_R/tree/master/0064-minimum-path-sum) |
 | [0542-01-matrix](https://github.com/Roshika24/LC_R/tree/master/0542-01-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/Roshika24/LC_R/tree/master/1162-as-far-from-land-as-possible) |
 | [1463-cherry-pickup-ii](https://github.com/Roshika24/LC_R/tree/master/1463-cherry-pickup-ii) |
